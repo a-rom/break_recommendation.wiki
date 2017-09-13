@@ -8,6 +8,10 @@ http://qiita.com/oggata/items/8fc84124a256bfa505c0
 
 http://qiita.com/TakahiroYamamoto/items/e970658a98a4e659cf9e
 
+* 静止画像の顔認識を試す （標準SDK〜CoreImageのCIDetectorを利用する）
+
+http://tokyo.supersoftware.co.jp/code/7668
+
 
 
 
